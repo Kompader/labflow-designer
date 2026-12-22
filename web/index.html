@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LabFlow Designer</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand"><span class="logo">L</span><div><strong>LabFlow</strong><small>QC workbench</small></div></div>
+  <nav id="navigation" aria-label="Main navigation"></nav>
+  <div class="side-foot"><span class="dot"></span><div>Local demonstration<small>SQLite workspace</small></div></div>
+</aside>
+<main>
+  <header class="topbar"><div class="breadcrumb">Quality control <span>/</span> <strong id="crumb">Work queue</strong></div>
+    <label class="role">Demo user <select id="actor" aria-label="Select demo user"></select></label>
+  </header>
+  <div class="content">
+    <header class="page-head"><div><h1 id="title">Work queue</h1><p id="subtitle"></p></div><span class="environment">Training data</span></header>
+    <div id="feedback" role="status" hidden></div>
+    <div id="page" aria-live="polite"><p>Loading workspace…</p></div>
+    <footer>Portfolio prototype · Fictional records · Not a validated GMP system</footer>
+  </div>
+</main>
+</body>
+</html>
